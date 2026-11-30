@@ -1,0 +1,23 @@
+<!--
+  文件职责：页屿的新标签页 HTML 入口。
+  当前边界：只提供应用根节点和后续组件挂载位置，不包含业务逻辑。
+  对应任务：Task 01、Task 06、Task 08。
+-->
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>页屿 TabIsle</title>
+  </head>
+  <body>
+    <main id="app" data-testid="workspace">
+      <nav data-testid="category-rail" aria-label="网站分类"></nav>
+      <section data-testid="search-box">
+        <label for="site-search">搜索网页</label>
+        <input id="site-search" type="search" autocomplete="off" />
+      </section>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
